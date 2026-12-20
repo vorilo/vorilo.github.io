@@ -1,0 +1,99 @@
+﻿<!DOCTYPE html>
+<html lang="nl">
+<head>
+<!-- ======================= PAGINA-INSTELLINGEN ======================= -->
+<meta charset="UTF-8"> <!-- Unicode-tekens -->
+<meta name="viewport" content="width=device-width, initial-scale=1"> <!-- Responsive weergave -->
+<title>Vorilo</title> <!-- Paginatitel -->
+<link rel="icon" href="assets/images/Logo-V_zonder%20background.png"> <!-- Websitepictogram -->
+<link rel="stylesheet" href="assets/css/style.css"> <!-- Centrale huisstijl -->
+ <link rel="stylesheet" href="assets/css/BottomBar.css">
+</head>
+<body>
+<!-- ======================= NAVIGATIE ======================= -->
+<header class="site-header">
+<nav class="container navigation" aria-label="Navigatie">
+<a class="brand" href="#home">
+<img src="assets/images/Logo-V_zonder%20background.png" alt=""> <!-- Origineel logo -->
+<span>Vorilo</span> <!-- Merknaam -->
+</a>
+<div class="nav-links">
+<a href="#projects" data-i18n="navProjects">Projecten</a>
+<a href="#about" data-i18n="navAbout">Over Vorilo</a>
+</div>
+<select id="language-select" aria-label="Language"> <!-- Taalkeuze -->
+<option value="nl">Nederlands</option>
+<option value="en">English</option>
+</select>
+</nav>
+</header>
+<main id="home">
+<!-- ======================= INTRODUCTIE ======================= -->
+<section class="hero">
+<div class="container">
+<h1 data-i18n="heroTitle">Digitale toepassingen, toegankelijk voor iedereen.</h1>
+<p data-i18n="heroText">Onafhankelijke softwareontwikkeling zonder persoonlijk winstoogmerk.</p>
+<a class="button" href="#projects" data-i18n="discoverProjects">Ontdek onze projecten</a>
+</div>
+</section>
+<!-- ======================= PROJECTEN ======================= -->
+<section id="projects" class="container section">
+<h2 data-i18n="projectsTitle">Onze projecten</h2>
+<div class="project-grid">
+<!-- MyFamTreeCollab -->
+<article class="project-card">
+<img src="assets/images/Logo-Stamboom.png" alt="">
+<h3>MyFamTreeCollab</h3>
+<p data-i18n="familyDescription">Samen stambomen opbouwen, beheren en delen.</p>
+<a class="project-link" href="https://vorilo2000-source.github.io/MyFamTreeCollab/" data-i18n="visitProject">Naar het project</a>
+</article>
+<!-- MyTrailWalks -->
+<article class="project-card">
+<img src="assets/images/Logo-MyTrailWalks.png" alt="">
+<h3>MyTrailWalks</h3>
+<p data-i18n="walkingDescription">Wandelroutes ontdekken, vastleggen en delen.</p>
+<a class="project-link" href="https://vorilo2000-source.github.io/MyTrailWalks/" data-i18n="visitProject">Naar het project</a>
+</article>
+<!-- FOE Data -->
+<article class="project-card">
+<img src="assets/images/Logo_Foe-Data_zonder%20background.png" alt="">
+<h3>FOE Data</h3>
+<p data-i18n="foeDescription">Spelstatistieken, historische data en gildemanagement voor Forge of Empires, Brisgard (NL2).</p>
+<a class="project-link" href="https://vorilo2000-source.github.io/FOE-Data/" data-i18n="visitProject">Naar het project</a>
+</article>
+</div>
+</section>
+<!-- ======================= MISSIE ======================= -->
+<section id="about" class="about section">
+<div class="container">
+<h2 data-i18n="aboutTitle">Over Vorilo</h2>
+<p data-i18n="aboutText">Vorilo ontwikkelt digitale toepassingen zonder persoonlijk winstoogmerk. Onze applicaties zijn gratis waar mogelijk. Wanneer noodzakelijke kosten ontstaan, kunnen wij een kostendekkende bijdrage vragen.</p>
+<p data-i18n="surplusText">Eventuele overschotten worden gebruikt voor onderhoud en verdere ontwikkeling.</p>
+</div>
+</section>
+</main>
+<!-- ======================= FOOTER ======================= -->
+<footer class="bottombar">
+<div class="bottombar-content">
+<!-- ======================= VORILO COPYRIGHT ======================= -->
+<div class="bottom-left">
+<img class="vorilo-logo" src="assets/images/Logo-V_zonder%20background.png" alt="Vorilo"> <!-- Origineel logo -->
+<span>&copy; 2026 Vorilo</span> <!-- Copyright -->
+</div>
+<!-- ======================= JURIDISCHE LINKS ======================= -->
+<div class="bottom-center">
+<a href="docs/privacy.html" data-i18n="footerPrivacy">Privacy</a> &middot;
+<a href="docs/disclaimer.html" data-i18n="footerDisclaimer">Disclaimer</a> &middot;
+<a href="docs/terms.html" data-i18n="footerTerms">Gebruiksvoorwaarden</a>
+</div>
+<!-- ======================= WEBSITEVERSIE ======================= -->
+<div class="bottom-right">Vorilo v0.1</div> <!-- Versienummer -->
+</div>
+</footer>
+<!-- ======================= MEERTALIGHEID ======================= -->
+<script src="assets/i18n/nl.js"></script> <!-- Nederlandse vertalingen -->
+<script src="assets/i18n/en.js"></script> <!-- Engelse vertalingen -->
+<script src="assets/js/i18n.js"></script> <!-- Taalbeheer -->
+</body>
+</html>
+

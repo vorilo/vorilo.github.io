@@ -1,0 +1,150 @@
+﻿/* ======================= VORILO HUISSTIJL ======================= */
+:root {
+--orange: #C6530A; /* Scorched Orange */
+--orange-dark: #A94106; /* Contrasterende knopkleur */
+--orange-light: #F28C18; /* Secundaire accentkleur */
+--dark: #202428; /* Antraciet */
+--muted: #59636D; /* Secundaire tekst */
+--white: #FFFFFF; /* Witte achtergrond */
+--light: #F3F4F6; /* Lichtgrijze achtergrond */
+--border: #E1E4E8; /* Subtiele randen */
+--radius: 12px; /* Afronding van elementen */
+--max-width: 1200px; /* Maximale inhoudsbreedte */
+--shadow: 0 6px 24px rgba(32,36,40,.07); /* Lichte schaduw */
+}
+
+/* ======================= BASIS ======================= */
+* { box-sizing: border-box; } /* Voorspelbare afmetingen */
+html { scroll-behavior: smooth; } /* Navigatie tussen secties */
+body {
+margin: 0; /* Geen buitenmarge */
+font-family: system-ui, -apple-system, "Segoe UI", sans-serif; /* Systeemlettertype */
+color: var(--dark); /* Algemene tekstkleur */
+background: var(--white); /* Basisachtergrond */
+line-height: 1.65; /* Leesbare regelafstand */
+}
+img { max-width: 100%; } /* Voorkomt te brede afbeeldingen */
+a { color: var(--orange-dark); } /* Standaard linkkleur */
+a:focus-visible, select:focus-visible { outline: 3px solid var(--orange); outline-offset: 4px; } /* Toetsenbordfocus */
+.container {
+width: min(100% - 40px, var(--max-width)); /* Flexibele inhoudsbreedte */
+margin-inline: auto; /* Horizontaal centreren */
+}
+.section { padding-block: 64px; } /* Sectieafstand */
+h1, h2, h3 { line-height: 1.2; margin-top: 0; } /* Compacte koppen */
+h2 { font-size: clamp(1.7rem, 3vw, 2.2rem); } /* Schaalbare sectiekoppen */
+
+/* ======================= NAVIGATIE ======================= */
+.site-header {
+background: var(--white); /* Witte navigatiebalk */
+border-bottom: 3px solid var(--orange); /* Vorilo-accent */
+}
+.navigation {
+display: flex; /* Horizontale navigatie */
+align-items: center; /* Verticaal uitlijnen */
+gap: 24px; /* Ruimte tussen onderdelen */
+min-height: 74px; /* Hoogte van navigatie */
+}
+.brand {
+display: flex; /* Logo naast merknaam */
+align-items: center; /* Verticaal centreren */
+gap: 12px; /* Afstand tussen logo en tekst */
+margin-right: auto; /* Navigatie naar rechts */
+color: var(--dark); /* Merkkleur */
+font-size: 1.5rem; /* Merknaamgrootte */
+font-weight: 750; /* Duidelijke merknaam */
+text-decoration: none; /* Geen onderstreping */
+}
+.brand img { width: 48px; height: 48px; object-fit: contain; } /* Originele logoverhouding */
+.nav-links { display: flex; gap: 24px; } /* Navigatieafstand */
+.nav-links a { color: var(--dark); text-decoration: none; font-weight: 550; } /* Navigatielinks */
+.nav-links a:hover { color: var(--orange-dark); } /* Hoverkleur */
+#language-select {
+padding: 8px 12px; /* Binnenruimte */
+border: 1px solid var(--border); /* Rand taalkeuze */
+border-radius: 6px; /* Afronding */
+background: var(--white); /* Achtergrond */
+color: var(--dark); /* Tekstkleur */
+font: inherit; /* Consistent lettertype */
+}
+
+/* ======================= INTRODUCTIE ======================= */
+.hero {
+padding-block: clamp(64px, 9vw, 112px); /* Responsive verticale ruimte */
+background: linear-gradient(120deg, #FFF6ED, var(--white) 70%); /* Subtiel warm kleurverloop */
+}
+.hero h1 {
+max-width: 900px; /* Beheersbare tekstbreedte */
+font-size: clamp(2.2rem, 5vw, 3.8rem); /* Schaalbare hoofdtitel */
+letter-spacing: -.035em; /* Moderne typografie */
+margin-bottom: 20px; /* Afstand tot introductie */
+}
+.hero p { max-width: 680px; color: var(--muted); font-size: 1.2rem; } /* Introductietekst */
+.button {
+display: inline-block; /* Knopvorm */
+margin-top: 16px; /* Afstand boven knop */
+padding: 12px 24px; /* Binnenruimte */
+border-radius: 8px; /* Afronding */
+background: var(--orange-dark); /* Oranje knop */
+color: var(--white); /* Goed leesbare tekst */
+text-decoration: none; /* Geen onderstreping */
+font-weight: 650; /* Duidelijke knoptekst */
+}
+.button:hover { background: var(--dark); } /* Hoverweergave */
+
+/* ======================= PROJECTKAARTEN ======================= */
+.project-grid {
+display: grid; /* Kaartenstructuur */
+grid-template-columns: repeat(3, minmax(0, 1fr)); /* Drie gelijke kolommen */
+gap: 24px; /* Afstand tussen kaarten */
+}
+.project-card {
+display: flex; /* Verticale kaartinhoud */
+flex-direction: column; /* Inhoud onder elkaar */
+align-items: flex-start; /* Links uitlijnen */
+padding: 24px; /* Binnenruimte */
+border: 1px solid var(--border); /* Subtiele rand */
+border-radius: var(--radius); /* Kaartafronding */
+background: var(--white); /* Witte kaart */
+box-shadow: var(--shadow); /* Lichte diepte */
+}
+.project-card img {
+width: 100%; /* Volledige afbeeldingsruimte */
+height: 180px; /* Gelijke logohoogte */
+object-fit: contain; /* Logo niet vervormen */
+margin-bottom: 20px; /* Afstand tot projectnaam */
+}
+.project-card h3 { font-size: 1.3rem; margin-bottom: 8px; } /* Projectnaam */
+.project-card p { color: var(--muted); margin-top: 0; flex: 1; } /* Projectomschrijving */
+.project-link { font-weight: 650; text-underline-offset: 4px; } /* Projectlink */
+.project-link:hover { color: var(--dark); } /* Interactie */
+
+/* ======================= OVER VORILO ======================= */
+.about { background: var(--light); } /* Afzonderlijke informatiesectie */
+.about p { max-width: 850px; } /* Leesbare tekstbreedte */
+
+/* ======================= FOOTER ======================= */
+.site-footer {
+background: var(--dark); /* Antraciet */
+color: var(--white); /* Witte tekst */
+padding-block: 32px; /* Verticale ruimte */
+border-top: 3px solid var(--orange); /* Oranje accent */
+}
+.site-footer a { color: #FFFFFF; } /* Leesbare footerlink */
+.site-footer p { margin-block: 0 10px; } /* Regelafstand */
+
+/* ======================= RESPONSIVE WEERGAVE ======================= */
+@media (max-width: 900px) {
+.project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } /* Tablet */
+}
+@media (max-width: 620px) {
+.container { width: calc(100% - 32px); } /* Mobiele buitenruimte */
+.navigation { flex-wrap: wrap; gap: 12px; padding-block: 12px; } /* Flexibele navigatie */
+.nav-links { order: 3; width: 100%; gap: 20px; } /* Links op aparte regel */
+.project-grid { grid-template-columns: 1fr; } /* Een kaart per rij */
+.section { padding-block: 40px; } /* Compactere secties */
+.hero { padding-block: 56px; } /* Mobiele introductie */
+}
+@media (prefers-reduced-motion: reduce) {
+html { scroll-behavior: auto; } /* Respecteert bewegingsvoorkeur */
+}
