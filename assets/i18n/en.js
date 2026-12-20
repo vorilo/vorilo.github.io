@@ -4,7 +4,7 @@ window.VoriloTranslations.en = { // English dictionary.
 navLabel: "Navigation", // Navigation accessibility label.
 languageLabel: "Language selection", // Language accessibility label.
 navProjects: "Projects", // Projects navigation.
-navAbout: "About Vorilo", // About navigation.
+ navAbout: "About", // About section.
  heroTitle: "Vorilo", // Website name.
 heroText: "Independent software development without private financial gain.", // Introduction.
 discoverProjects: "Discover our projects", // Introduction button.
@@ -13,7 +13,7 @@ familyDescription: "Build, manage and share family trees together.", // MyFamTre
 walkingDescription: "Discover, record and share walking routes.", // MyTrailWalks.
 foeDescription: "Game statistics, historical data and guild management for Forge of Empires, Brisgard (NL2).", // FOE Data.
 visitProject: "Visit project", // Project link.
-aboutTitle: "About Vorilo", // About section heading.
+ aboutTitle: "About", // About section.
 aboutText: "Vorilo develops digital applications without pursuing private financial gain. Our applications are available free of charge wherever possible. When necessary expenses arise, we may request a contribution to cover these costs.", // Mission.
 surplusText: "Any surplus is reinvested in maintenance and further development.", // Use of surplus.
 foeDisclaimer: "FOE Data is an independent project and is not officially affiliated with InnoGames." // Independence.
@@ -57,6 +57,7 @@ termsResponsible: "Use the website and applications lawfully and respect the rig
 termsAvailabilityTitle: "Development and availability", // Availability.
 termsAvailability: "Vorilo projects are under development. Features and availability may change. These terms do not limit applicable statutory rights." // Terms.
 }); // End of legal translations.
+
 
 
 

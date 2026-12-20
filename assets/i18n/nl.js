@@ -4,7 +4,7 @@ window.VoriloTranslations.nl = { // Nederlandse woordenlijst.
 navLabel: "Navigatie", // Toegankelijkheidslabel navigatie.
 languageLabel: "Taalkeuze", // Toegankelijkheidslabel taalkeuze.
 navProjects: "Projecten", // Navigatie projecten.
-navAbout: "Over Vorilo", // Navigatie organisatie.
+ navAbout: "Over", // About section.
  heroTitle: "Vorilo", // Website name.
 heroText: "Onafhankelijke softwareontwikkeling zonder persoonlijk winstoogmerk.", // Introductie.
 discoverProjects: "Ontdek onze projecten", // Introductieknop.
@@ -13,7 +13,7 @@ familyDescription: "Samen stambomen opbouwen, beheren en delen.", // MyFamTreeCo
 walkingDescription: "Wandelroutes ontdekken, vastleggen en delen.", // MyTrailWalks.
 foeDescription: "Spelstatistieken, historische data en gildemanagement voor Forge of Empires, Brisgard (NL2).", // FOE Data.
 visitProject: "Naar het project", // Projectlink.
-aboutTitle: "Over Vorilo", // Sectiekop organisatie.
+ aboutTitle: "Over", // About section.
 aboutText: "Vorilo ontwikkelt digitale toepassingen zonder persoonlijk winstoogmerk. Onze applicaties zijn gratis waar mogelijk. Wanneer noodzakelijke kosten ontstaan, kunnen wij een kostendekkende bijdrage vragen.", // Missie.
 surplusText: "Eventuele overschotten worden gebruikt voor onderhoud en verdere ontwikkeling.", // Bestemming overschotten.
 foeDisclaimer: "FOE Data is een onafhankelijk project en is niet officieel verbonden aan InnoGames." // Onafhankelijkheid.
@@ -57,6 +57,7 @@ termsResponsible: "Gebruik de website en applicaties op een rechtmatige manier e
 termsAvailabilityTitle: "Ontwikkeling en beschikbaarheid", // Beschikbaarheid.
 termsAvailability: "Vorilo-projecten zijn in ontwikkeling. Functionaliteit en beschikbaarheid kunnen wijzigen. Deze voorwaarden beperken geen toepasselijke wettelijke rechten." // Voorwaarden.
 }); // Einde juridische vertalingen.
+
 
 
 
