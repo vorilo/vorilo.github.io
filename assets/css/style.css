@@ -148,3 +148,58 @@ border-top: 3px solid var(--orange); /* Oranje accent */
 @media (prefers-reduced-motion: reduce) {
 html { scroll-behavior: auto; } /* Respecteert bewegingsvoorkeur */
 }
+
+/* ======================= VORILO DARK THEME ======================= */
+:root {
+color-scheme: dark; /* Donkere systeemelementen */
+--page-background: #13171D; /* Donkere FOE Data-basis */
+--surface: #1D242D; /* Antraciet projectkaarten */
+--nav-background: #10141A; /* Donkere navigatie */
+--text: #E8ECF1; /* Lichte hoofdtekst */
+--muted: #9DAABA; /* Secundaire tekst */
+--border: #303B48; /* Subtiele randen */
+--accent: #EF852E; /* Helder oranje voor tekst en links */
+--shadow: 0 6px 24px rgba(0,0,0,.24); /* Donkere schaduw */
+}
+body {
+background: var(--page-background); /* Donkere pagina */
+color: var(--text); /* Leesbare lichte tekst */
+}
+a { color: var(--accent); } /* Oranje hyperlinks */
+a:hover { color: var(--orange-light); } /* Hoverkleur */
+.site-header { background: var(--nav-background); } /* Donkere navigatiebalk */
+.brand { color: var(--text); } /* Lichte merknaam */
+.nav-links a { color: var(--text); } /* Lichte navigatielinks */
+.nav-links a:hover { color: var(--accent); } /* Oranje hover */
+#language-select {
+background: var(--surface); /* Donkere taalkeuze */
+color: var(--text); /* Lichte taaltekst */
+border-color: var(--border); /* Subtiele rand */
+}
+.hero {
+background: linear-gradient(120deg, #251D19, var(--page-background) 75%); /* Subtiele Scorched Orange-sfeer */
+}
+.project-card {
+background: var(--surface); /* Donkere kaarten */
+border-color: var(--border); /* Donkere kaartranden */
+}
+.project-card img { border-radius: 8px; } /* Originele logo's behouden */
+.project-link { color: var(--accent); } /* Oranje projectlinks */
+.project-link:hover { color: var(--text); } /* Lichte hovertekst */
+.about { background: var(--surface); } /* Antraciet Over-sectie */
+/* BottomBar.css blijft ongewijzigd. */
+
+/* ======================= VORILO BRAND COLORS ======================= */
+:root {
+--vorilo-blue: #0868D7; /* Blauw uit het Vorilo-logo */
+--vorilo-cyan: #15B9DE; /* Cyaan uit het Vorilo-logo */
+--vorilo-green: #36BD72; /* Groen uit het Vorilo-logo */
+--vorilo-lime: #C4DB29; /* Geelgroen uit het Vorilo-logo */
+--vorilo-orange: #FFA516; /* Oranje uit het Vorilo-logo */
+--vorilo-scorched-orange: #C6530A; /* Scorched Orange-accent */
+--vorilo-gradient: linear-gradient(90deg, var(--vorilo-blue), var(--vorilo-cyan), var(--vorilo-green), var(--vorilo-lime), var(--vorilo-orange)); /* Herkenbaar merkkleurverloop */
+}
+.site-header {
+border-bottom: 3px solid transparent; /* Ruimte voor de merkkleurstrook */
+border-image: var(--vorilo-gradient) 1; /* Vorilo-kleurverloop onder de navigatiebalk */
+}
