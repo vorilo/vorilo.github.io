@@ -5,7 +5,7 @@ navLabel: "Navigatie", // Toegankelijkheidslabel navigatie.
 languageLabel: "Taalkeuze", // Toegankelijkheidslabel taalkeuze.
 navProjects: "Projecten", // Navigatie projecten.
 navAbout: "Over Vorilo", // Navigatie organisatie.
-heroTitle: "Digitale toepassingen, toegankelijk voor iedereen.", // Hoofdtitel.
+ heroTitle: "Vorilo", // Website name.
 heroText: "Onafhankelijke softwareontwikkeling zonder persoonlijk winstoogmerk.", // Introductie.
 discoverProjects: "Ontdek onze projecten", // Introductieknop.
 projectsTitle: "Onze projecten", // Sectiekop.
@@ -57,5 +57,6 @@ termsResponsible: "Gebruik de website en applicaties op een rechtmatige manier e
 termsAvailabilityTitle: "Ontwikkeling en beschikbaarheid", // Beschikbaarheid.
 termsAvailability: "Vorilo-projecten zijn in ontwikkeling. Functionaliteit en beschikbaarheid kunnen wijzigen. Deze voorwaarden beperken geen toepasselijke wettelijke rechten." // Voorwaarden.
 }); // Einde juridische vertalingen.
+
 
 

@@ -5,7 +5,7 @@ navLabel: "Navigation", // Navigation accessibility label.
 languageLabel: "Language selection", // Language accessibility label.
 navProjects: "Projects", // Projects navigation.
 navAbout: "About Vorilo", // About navigation.
-heroTitle: "Digital applications, accessible to everyone.", // Main heading.
+ heroTitle: "Vorilo", // Website name.
 heroText: "Independent software development without private financial gain.", // Introduction.
 discoverProjects: "Discover our projects", // Introduction button.
 projectsTitle: "Our projects", // Section heading.
@@ -57,5 +57,6 @@ termsResponsible: "Use the website and applications lawfully and respect the rig
 termsAvailabilityTitle: "Development and availability", // Availability.
 termsAvailability: "Vorilo projects are under development. Features and availability may change. These terms do not limit applicable statutory rights." // Terms.
 }); // End of legal translations.
+
 
 
